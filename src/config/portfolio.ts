@@ -164,7 +164,7 @@ export const portfolioConfig: PortfolioConfig = {
     paragraphs: [
       "I'm a backend-focused engineer who likes working close to the fundamentals — concurrency, data flow, query plans and the critical path of a request. Most of my career has been spent on systems where latency and correctness both matter.",
       "Today I lead teams at Worklife Tech as Associate Manager, building the claims-processing platform behind VisoryHealth, a U.S. pharmacy benefit management program. Before that, I was one of the first engineers at Algomox, building the data-collection backbone for its AIOps and MLOps platforms.",
-      "Outside the day job I build developer tools — most recently NexQL, an open-source PostgreSQL toolkit for VS Code and AI agents — and I hold a Master's in Computer Science focused on system design and data engineering.",
+      "Outside the day job I build developer tools — most recently NexQL, an open-core PostgreSQL toolkit for VS Code and AI agents — and I hold a Master's in Computer Science focused on system design and data engineering.",
     ],
     focusAreas: [
       {
@@ -267,9 +267,9 @@ export const portfolioConfig: PortfolioConfig = {
       domain: "Developer tools · PostgreSQL & AI agents",
       roles: [{ title: "Creator & Maintainer", period: "Apr 2025 — Present" }],
       highlights: [
-        "Designed, built and ship NexQL end to end as a production-grade, open-source PostgreSQL toolkit (formerly PgStudio) — product, architecture, implementation, release and docs.",
-        "VS Code extension for building, exploring and querying Postgres with AI-assisted help, built in TypeScript.",
-        "Rust MCP server that lets AI assistants and agents such as Claude and Cursor safely read and understand Postgres data models.",
+        "Designed, built and ship NexQL end to end as a production-grade, open-core PostgreSQL toolkit (formerly PgStudio) — product, architecture, implementation, release and docs. The core is MIT-licensed; the Marketplace build adds Pro features.",
+        "VS Code extension (v2.6 stable) for building, exploring and querying Postgres, with a one-click Database Health Report, lock-safety warnings on risky DDL and AI-assisted help, built in TypeScript.",
+        "Standalone Rust MCP server (55 tools, read-only by default) that lets AI assistants such as Claude, Cursor and Codex understand a Postgres schema safely; installs in Claude Desktop with one download.",
         "Matching editor theme pack for VS Code and its open-source forks, plus the product site at nexql.astrx.dev.",
       ],
       technologies: ["TypeScript", "Rust", "PostgreSQL", "MCP", "VS Code API"],
@@ -315,7 +315,7 @@ export const portfolioConfig: PortfolioConfig = {
         title: "NexQL",
         kind: "VS Code extension · MCP server · themes",
         summary:
-          "Open-source PostgreSQL toolkit (formerly PgStudio): an editor extension, a Rust MCP server for AI assistants, and a matching theme pack.",
+          "Open-core PostgreSQL toolkit (formerly PgStudio): a VS Code extension, a standalone Rust MCP server for AI assistants, and a 39-variant theme pack.",
         tags: ["TypeScript", "Rust", "PostgreSQL", "MCP"],
         url: "https://nexql.astrx.dev",
         urlLabel: "nexql.astrx.dev",
@@ -324,11 +324,59 @@ export const portfolioConfig: PortfolioConfig = {
       {
         title: "Pacpad",
         kind: "Terminal app",
-        summary: "Terminal app manager for Arch Linux, written in Rust with Ratatui.",
-        tags: ["Rust", "TUI"],
+        summary:
+          "Terminal app manager for Arch Linux, written in Rust with Ratatui: repos, live AUR search, update checks and app launchers, with an animated Pac-Man overlay on every package transaction.",
+        tags: ["Rust", "TUI", "Arch Linux"],
         url: "https://pacpad.astrx.dev",
         urlLabel: "pacpad.astrx.dev",
         github: "https://github.com/ric-v/pacpad",
+      },
+      {
+        title: "Nordlys",
+        kind: "Linux desktop · early days",
+        summary:
+          "A frosted, keyboard-first Linux desktop in Rust: a shell (bar, launcher, notifications, lock screen) and its own Wayland compositor where the newest window always takes the centre.",
+        tags: ["Rust", "Wayland", "Smithay"],
+        url: "https://github.com/nordlys-de/nordlys",
+        urlLabel: "github.com/nordlys-de",
+        github: "https://github.com/nordlys-de/nordlys",
+      },
+      {
+        title: "P2S VPN",
+        kind: "Windows app",
+        summary:
+          "Open-source client that connects to several Azure Point-to-Site VPNs at once with Entra ID sign-in, each on its own network adapter.",
+        tags: [".NET", "Azure", "OpenVPN"],
+        url: "https://github.com/ric-v/open-azure-p2s-vpn-client/releases/latest",
+        urlLabel: "Latest release",
+        github: "https://github.com/ric-v/open-azure-p2s-vpn-client",
+      },
+      {
+        title: "Wallpaper Rotator",
+        kind: "Linux tray app",
+        summary: "System-tray wallpaper rotator for any Linux desktop, with still and live wallpapers chosen by time of day.",
+        tags: ["Python", "Qt", "Linux"],
+        url: "https://github.com/ric-v/omarchy-wallrotator",
+        urlLabel: "github.com/ric-v",
+        github: "https://github.com/ric-v/omarchy-wallrotator",
+      },
+      {
+        title: "desk-critter",
+        kind: "Claude Code mod",
+        summary: "A pixel critter that lives in the Claude app and the terminal and acts out what Claude is doing.",
+        tags: ["TypeScript", "Claude Code"],
+        url: "https://github.com/ric-v/claude-desk-critter",
+        urlLabel: "github.com/ric-v",
+        github: "https://github.com/ric-v/claude-desk-critter",
+      },
+      {
+        title: "ket-zero",
+        kind: "Learning in public",
+        summary: "Study notes and an open-source quantum simulator in Go, built while learning quantum computing from scratch.",
+        tags: ["Go", "Quantum"],
+        url: "https://github.com/ket-zero",
+        urlLabel: "github.com/ket-zero",
+        github: "https://github.com/ket-zero/ket-zero",
       },
       {
         title: "And the time is…",
@@ -342,7 +390,7 @@ export const portfolioConfig: PortfolioConfig = {
       {
         title: "Drawdown",
         kind: "Web app",
-        summary: "Daily portfolio tracker and trading journal.",
+        summary: "Daily portfolio tracker and trading journal with an equity curve, drawdown analysis and Google/Microsoft sign-in.",
         tags: ["Next.js", "React", "Tailwind CSS"],
         url: "https://drawdown.astrx.dev",
         urlLabel: "drawdown.astrx.dev",
